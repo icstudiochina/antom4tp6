@@ -1,0 +1,23 @@
+{
+    "name": "antom4tp6",
+    "description": "Antom payment gateway for ThinkPHP 6.x — Hong Kong Hosted Checkout",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": ">=7.1",
+        "antom/global-open-sdk-php": "^1.4",
+        "topthink/framework": "^6.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Youweito\\AntomPay\\": "src/"
+        }
+    },
+    "extra": {
+        "think": {
+            "services": [
+                "Youweito\\AntomPay\\AntomService"
+            ]
+        }
+    }
+}
